@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>New Zealand Emergency Mobile Alert feed</title>
+  <link rel="self" href="https://alerthub.civildefence.govt.nz/atom/pwp" />
+  <subtitle>A feed of current or recent Emergency Mobile Alerts issued in New Zealand.</subtitle>
+  <id>https://alerthub.civildefence.govt.nz/atom/pwp</id>
+  <updated>2026-12-25T19:03:06Z</updated>
+  <entry>
+    <title>FIRE - Stay Inside Notice</title>
+    <link rel="alternate" href="https://alerthub.civildefence.govt.nz/messages/cap/Mi40OS4wLjAuNTU0LjQuNTA4LjUwNg" />
+    <author>
+      <name>New Zealand Emergency Mobile Alert</name>
+      <email>emergency.management@nema.govt.nz</email>
+    </author>
+    <id>https://alerthub.civildefence.govt.nz/messages/cap/2.49.0.0.554.4.508.506#0</id>
+    <updated>2026-12-24T06:36:39Z</updated>
+    <published>2026-12-24T06:36:38Z</published>
+    <content>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;alert xmlns="urn:oasis:names:tc:emergency:cap:1.2"&gt;&lt;identifier&gt;2.49.0.0.554.4.508.506&lt;/identifier&gt;&lt;sender&gt;info@fireandemergency.nz&lt;/sender&gt;&lt;sent&gt;2026-12-24T06:36:38-00:00&lt;/sent&gt;&lt;status&gt;Actual&lt;/status&gt;&lt;msgType&gt;Cancel&lt;/msgType&gt;&lt;scope&gt;Public&lt;/scope&gt;&lt;references&gt;info@fireandemergency.nz,2.49.0.0.554.4.507.506,2026-12-24T06:21:06-00:00&lt;/references&gt;&lt;info&gt;&lt;language&gt;en-US&lt;/language&gt;&lt;category&gt;Fire&lt;/category&gt;&lt;event&gt;Fire&lt;/event&gt;&lt;urgency&gt;Immediate&lt;/urgency&gt;&lt;severity&gt;Severe&lt;/severity&gt;&lt;certainty&gt;Observed&lt;/certainty&gt;&lt;effective&gt;2026-12-24T06:36:38-00:00&lt;/effective&gt;&lt;expires&gt;2026-12-24T06:36:38-00:00&lt;/expires&gt;&lt;senderName&gt;Fire and Emergency New Zealand&lt;/senderName&gt;&lt;headline&gt;FIRE - Stay Inside Notice&lt;/headline&gt;&lt;description&gt;FIRE &amp;amp; EMERGENCY ALERT: The threat from the smoke caused by the fire at Utuhina Hot Springs Fishing Lodge 99 Lake Road has ended, you are no longer required to stay indoors with doors and windows closed. http://firealert.nz/&lt;/description&gt;&lt;area&gt;&lt;areaDesc&gt;Alert area&lt;/areaDesc&gt;&lt;polygon&gt;-38.12268,176.24325 -38.12623,176.22766 -38.14017,176.25326 -38.13145,176.27123 -38.12268,176.24325&lt;/polygon&gt;&lt;/area&gt;&lt;/info&gt;&lt;/alert&gt;</content>
+    <summary>FIRE &amp; EMERGENCY ALERT: The threat from the smoke caused by the fire at Utuhina Hot Springs Fishing Lodge 99 Lake Road has ended, you are no longer required to stay indoors with doors and windows closed. http://firealert.nz/</summary>
+  </entry>
+  <entry>
+    <title>Wildfire - West Melson</title>
+    <link rel="alternate" href="https://alerthub.civildefence.govt.nz/messages/cap/Mi40OS4wLjAuNTU0LjQuNTExLjUwOQ" />
+    <author>
+      <name>New Zealand Emergency Mobile Alert</name>
+      <email>emergency.management@nema.govt.nz</email>
+    </author>
+    <id>https://alerthub.civildefence.govt.nz/messages/cap/2.49.0.0.554.4.511.509#0</id>
+    <updated>2026-12-24T15:15:10Z</updated>
+    <published>2026-12-24T15:15:09Z</published>
+    <content>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;alert xmlns="urn:oasis:names:tc:emergency:cap:1.2"&gt;&lt;identifier&gt;2.49.0.0.554.4.511.509&lt;/identifier&gt;&lt;sender&gt;info@fireandemergency.nz&lt;/sender&gt;&lt;sent&gt;2026-12-24T15:15:09-00:00&lt;/sent&gt;&lt;status&gt;Actual&lt;/status&gt;&lt;msgType&gt;Update&lt;/msgType&gt;&lt;scope&gt;Public&lt;/scope&gt;&lt;references&gt;info@fireandemergency.nz,2.49.0.0.554.4.510.509,2026-12-24T13:36:06-00:00&lt;/references&gt;&lt;info&gt;&lt;language&gt;en-US&lt;/language&gt;&lt;category&gt;Fire&lt;/category&gt;&lt;event&gt;F4614682&lt;/event&gt;&lt;urgency&gt;Immediate&lt;/urgency&gt;&lt;severity&gt;Severe&lt;/severity&gt;&lt;certainty&gt;Observed&lt;/certainty&gt;&lt;effective&gt;2026-12-24T15:15:09-00:00&lt;/effective&gt;&lt;expires&gt;2026-12-24T18:00:00-00:00&lt;/expires&gt;&lt;senderName&gt;Fire and Emergency New Zealand&lt;/senderName&gt;&lt;headline&gt;Wildfire - West Melson&lt;/headline&gt;&lt;description&gt;FIRE AND EMERGENCY ALERT: Update: 0415hrs- Due to a large uncontrolled wildfire in West Melton. All residents on Chatterton's Road, Kettlewell Drive, Miners Road and Dawsons Road between Old West Coast Road and West Coast Road are to evacuate immediately. All other residents in the West Melton area are to prepare to evacuate. For more information, go to firealert.nz&lt;/description&gt;&lt;area&gt;&lt;areaDesc&gt;Alert area&lt;/areaDesc&gt;&lt;polygon&gt;-43.53403,172.25467 -43.54046,172.49316 -43.5202,172.5052 -43.51162,172.50698 -43.50758,172.50994 -43.47977,172.51389 -43.48077,172.28508 -43.53403,172.25467&lt;/polygon&gt;&lt;/area&gt;&lt;/info&gt;&lt;/alert&gt;</content>
+    <summary>FIRE AND EMERGENCY ALERT: Update: 0415hrs- Due to a large uncontrolled wildfire in West Melton. All residents on Chatterton's Road, Kettlewell Drive, Miners Road and Dawsons Road between Old West Coast Road and West Coast Road are to evacuate immediately. All other residents in the West Melton area are to prepare to evacuate. For more information, go to firealert.nz</summary>
+  </entry>
+  <entry>
+    <title>Wildfire - West Melton</title>
+    <link rel="alternate" href="https://alerthub.civildefence.govt.nz/messages/cap/Mi40OS4wLjAuNTU0LjQuNTEyLjUxMg" />
+    <author>
+      <name>New Zealand Emergency Mobile Alert</name>
+      <email>emergency.management@nema.govt.nz</email>
+    </author>
+    <id>https://alerthub.civildefence.govt.nz/messages/cap/2.49.0.0.554.4.512.512#0</id>
+    <updated>2026-12-24T19:41:29Z</updated>
+    <published>2026-12-24T19:41:28Z</published>
+    <content>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;alert xmlns="urn:oasis:names:tc:emergency:cap:1.2"&gt;&lt;identifier&gt;2.49.0.0.554.4.512.512&lt;/identifier&gt;&lt;sender&gt;info@fireandemergency.nz&lt;/sender&gt;&lt;sent&gt;2026-12-24T19:41:28-00:00&lt;/sent&gt;&lt;status&gt;Actual&lt;/status&gt;&lt;msgType&gt;Alert&lt;/msgType&gt;&lt;scope&gt;Public&lt;/scope&gt;&lt;info&gt;&lt;language&gt;en-US&lt;/language&gt;&lt;category&gt;Fire&lt;/category&gt;&lt;event&gt;F4614682&lt;/event&gt;&lt;urgency&gt;Immediate&lt;/urgency&gt;&lt;severity&gt;Severe&lt;/severity&gt;&lt;certainty&gt;Observed&lt;/certainty&gt;&lt;effective&gt;2026-12-24T19:41:28-00:00&lt;/effective&gt;&lt;expires&gt;2026-12-25T07:41:28-00:00&lt;/expires&gt;&lt;senderName&gt;Fire and Emergency New Zealand&lt;/senderName&gt;&lt;headline&gt;Wildfire - West Melton&lt;/headline&gt;&lt;description&gt;FIRE AND EMERGENCY ALERT: Update: 0824hrs- Due to a large uncontrolled wildfire in West Melton. All residents on Chatterton's Road, Kettlewell Drive, Miners Road and Dawsons Road between Old West Coast Road and West Coast Road are to evacuate immediately. All other residents in the West Melton area are to prepare to evacuate. For more information, go to firealert.nz&lt;/description&gt;&lt;area&gt;&lt;areaDesc&gt;Alert area&lt;/areaDesc&gt;&lt;polygon&gt;-43.53403,172.25467 -43.54046,172.49316 -43.5202,172.5052 -43.51162,172.50698 -43.50758,172.50994 -43.47977,172.51389 -43.48077,172.28508 -43.53403,172.25467&lt;/polygon&gt;&lt;/area&gt;&lt;/info&gt;&lt;/alert&gt;</content>
+    <summary>FIRE AND EMERGENCY ALERT: Update: 0824hrs- Due to a large uncontrolled wildfire in West Melton. All residents on Chatterton's Road, Kettlewell Drive, Miners Road and Dawsons Road between Old West Coast Road and West Coast Road are to evacuate immediately. All other residents in the West Melton area are to prepare to evacuate. For more information, go to firealert.nz</summary>
+  </entry>
+  <entry>
+    <title>Wildfire - West Melton</title>
+    <link rel="alternate" href="https://alerthub.civildefence.govt.nz/messages/cap/Mi40OS4wLjAuNTU0LjQuNTEzLjUxMw" />
+    <author>
+      <name>New Zealand Emergency Mobile Alert</name>
+      <email>emergency.management@nema.govt.nz</email>
+    </author>
+    <id>https://alerthub.civildefence.govt.nz/messages/cap/2.49.0.0.554.4.513.513#0</id>
+    <updated>2026-12-25T07:00:27Z</updated>
+    <published>2026-12-25T07:00:26Z</published>
+    <content>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;alert xmlns="urn:oasis:names:tc:emergency:cap:1.2"&gt;&lt;identifier&gt;2.49.0.0.554.4.513.513&lt;/identifier&gt;&lt;sender&gt;info@fireandemergency.nz&lt;/sender&gt;&lt;sent&gt;2026-12-25T07:00:26-00:00&lt;/sent&gt;&lt;status&gt;Actual&lt;/status&gt;&lt;msgType&gt;Alert&lt;/msgType&gt;&lt;scope&gt;Public&lt;/scope&gt;&lt;info&gt;&lt;language&gt;en-US&lt;/language&gt;&lt;category&gt;Fire&lt;/category&gt;&lt;event&gt;F4614680&lt;/event&gt;&lt;urgency&gt;Immediate&lt;/urgency&gt;&lt;severity&gt;Severe&lt;/severity&gt;&lt;certainty&gt;Observed&lt;/certainty&gt;&lt;effective&gt;2026-12-25T07:00:26-00:00&lt;/effective&gt;&lt;expires&gt;2026-12-25T19:00:26-00:00&lt;/expires&gt;&lt;senderName&gt;Fire and Emergency New Zealand&lt;/senderName&gt;&lt;headline&gt;Wildfire - West Melton&lt;/headline&gt;&lt;description&gt;FIRE AND EMERGENCY ALERT: Update 2000 hrs 25/12 - All residents from inside the area bounded by Old West Coast Rd (between Range Rd and Miners Rd), West Coast Rd to Halketts Rd and Weedons Ross Rd back to Old West Coast Rd must continue to stay out of the area. This will be reviewed at 0800 hrs on 26/12. For more information, go to firealert.nz&lt;/description&gt;&lt;area&gt;&lt;areaDesc&gt;West Melton Wildfire&lt;/areaDesc&gt;&lt;polygon&gt;-43.48001,172.28451 -43.48278,172.51118 -43.48252,172.51118 -43.51298,172.50979 -43.54116,172.49313 -43.53462,172.25535 -43.48001,172.28451&lt;/polygon&gt;&lt;/area&gt;&lt;/info&gt;&lt;/alert&gt;</content>
+    <summary>FIRE AND EMERGENCY ALERT: Update 2000 hrs 25/12 - All residents from inside the area bounded by Old West Coast Rd (between Range Rd and Miners Rd), West Coast Rd to Halketts Rd and Weedons Ross Rd back to Old West Coast Rd must continue to stay out of the area. This will be reviewed at 0800 hrs on 26/12. For more information, go to firealert.nz</summary>
+  </entry>
+  <entry>
+    <title>WILDFIRE - WEST MELTON</title>
+    <link rel="alternate" href="https://alerthub.civildefence.govt.nz/messages/cap/Mi40OS4wLjAuNTU0LjQuNTE0LjUxNA" />
+    <author>
+      <name>New Zealand Emergency Mobile Alert</name>
+      <email>emergency.management@nema.govt.nz</email>
+    </author>
+    <id>https://alerthub.civildefence.govt.nz/messages/cap/2.49.0.0.554.4.514.514#0</id>
+    <updated>2026-12-25T19:02:54Z</updated>
+    <published>2026-12-25T19:02:53Z</published>
+    <content>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;alert xmlns="urn:oasis:names:tc:emergency:cap:1.2"&gt;&lt;identifier&gt;2.49.0.0.554.4.514.514&lt;/identifier&gt;&lt;sender&gt;info@fireandemergency.nz&lt;/sender&gt;&lt;sent&gt;2026-12-25T19:02:53-00:00&lt;/sent&gt;&lt;status&gt;Actual&lt;/status&gt;&lt;msgType&gt;Alert&lt;/msgType&gt;&lt;scope&gt;Public&lt;/scope&gt;&lt;info&gt;&lt;language&gt;en-US&lt;/language&gt;&lt;category&gt;Fire&lt;/category&gt;&lt;event&gt;F4614680&lt;/event&gt;&lt;urgency&gt;Immediate&lt;/urgency&gt;&lt;severity&gt;Severe&lt;/severity&gt;&lt;certainty&gt;Observed&lt;/certainty&gt;&lt;effective&gt;2026-12-25T19:02:53-00:00&lt;/effective&gt;&lt;expires&gt;2026-12-25T23:02:53-00:00&lt;/expires&gt;&lt;senderName&gt;Fire and Emergency New Zealand&lt;/senderName&gt;&lt;headline&gt;WILDFIRE - WEST MELTON&lt;/headline&gt;&lt;description&gt;FIRE AND EMERGENCY ALERT: Update 0800 hrs 26/12 - All residents from inside the area bounded by Old West Coast Rd (between Range Rd and Miners Rd), West Coast Rd to Halketts Rd and Weedons Ross Rd back to Old West Coast Rd must continue to stay out of the area. This will be reviewed at 1200 hrs on 26/12. For more information, go to firealert.nz&lt;/description&gt;&lt;area&gt;&lt;areaDesc&gt;West Melton Wildfire&lt;/areaDesc&gt;&lt;polygon&gt;-43.48001,172.28451 -43.48278,172.51118 -43.48252,172.51118 -43.51298,172.50979 -43.54116,172.49313 -43.53462,172.25535 -43.48001,172.28451&lt;/polygon&gt;&lt;/area&gt;&lt;/info&gt;&lt;/alert&gt;</content>
+    <summary>FIRE AND EMERGENCY ALERT: Update 0800 hrs 26/12 - All residents from inside the area bounded by Old West Coast Rd (between Range Rd and Miners Rd), West Coast Rd to Halketts Rd and Weedons Ross Rd back to Old West Coast Rd must continue to stay out of the area. This will be reviewed at 1200 hrs on 26/12. For more information, go to firealert.nz</summary>
+  </entry>
+</feed>

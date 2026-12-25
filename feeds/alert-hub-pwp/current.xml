@@ -4,7 +4,7 @@
   <link rel="self" href="https://alerthub.civildefence.govt.nz/atom/pwp" />
   <subtitle>A feed of current or recent Emergency Mobile Alerts issued in New Zealand.</subtitle>
   <id>https://alerthub.civildefence.govt.nz/atom/pwp</id>
-  <updated>2026-12-25T19:03:06Z</updated>
+  <updated>2026-12-25T23:03:07Z</updated>
   <entry>
     <title>FIRE - Stay Inside Notice</title>
     <link rel="alternate" href="https://alerthub.civildefence.govt.nz/messages/cap/Mi40OS4wLjAuNTU0LjQuNTA4LjUwNg" />
@@ -74,5 +74,19 @@
     <content>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
 &lt;alert xmlns="urn:oasis:names:tc:emergency:cap:1.2"&gt;&lt;identifier&gt;2.49.0.0.554.4.514.514&lt;/identifier&gt;&lt;sender&gt;info@fireandemergency.nz&lt;/sender&gt;&lt;sent&gt;2026-12-25T19:02:53-00:00&lt;/sent&gt;&lt;status&gt;Actual&lt;/status&gt;&lt;msgType&gt;Alert&lt;/msgType&gt;&lt;scope&gt;Public&lt;/scope&gt;&lt;info&gt;&lt;language&gt;en-US&lt;/language&gt;&lt;category&gt;Fire&lt;/category&gt;&lt;event&gt;F4614680&lt;/event&gt;&lt;urgency&gt;Immediate&lt;/urgency&gt;&lt;severity&gt;Severe&lt;/severity&gt;&lt;certainty&gt;Observed&lt;/certainty&gt;&lt;effective&gt;2026-12-25T19:02:53-00:00&lt;/effective&gt;&lt;expires&gt;2026-12-25T23:02:53-00:00&lt;/expires&gt;&lt;senderName&gt;Fire and Emergency New Zealand&lt;/senderName&gt;&lt;headline&gt;WILDFIRE - WEST MELTON&lt;/headline&gt;&lt;description&gt;FIRE AND EMERGENCY ALERT: Update 0800 hrs 26/12 - All residents from inside the area bounded by Old West Coast Rd (between Range Rd and Miners Rd), West Coast Rd to Halketts Rd and Weedons Ross Rd back to Old West Coast Rd must continue to stay out of the area. This will be reviewed at 1200 hrs on 26/12. For more information, go to firealert.nz&lt;/description&gt;&lt;area&gt;&lt;areaDesc&gt;West Melton Wildfire&lt;/areaDesc&gt;&lt;polygon&gt;-43.48001,172.28451 -43.48278,172.51118 -43.48252,172.51118 -43.51298,172.50979 -43.54116,172.49313 -43.53462,172.25535 -43.48001,172.28451&lt;/polygon&gt;&lt;/area&gt;&lt;/info&gt;&lt;/alert&gt;</content>
     <summary>FIRE AND EMERGENCY ALERT: Update 0800 hrs 26/12 - All residents from inside the area bounded by Old West Coast Rd (between Range Rd and Miners Rd), West Coast Rd to Halketts Rd and Weedons Ross Rd back to Old West Coast Rd must continue to stay out of the area. This will be reviewed at 1200 hrs on 26/12. For more information, go to firealert.nz</summary>
+  </entry>
+  <entry>
+    <title>WILDFIRE - WEST MELTON</title>
+    <link rel="alternate" href="https://alerthub.civildefence.govt.nz/messages/cap/Mi40OS4wLjAuNTU0LjQuNTE1LjUxNQ" />
+    <author>
+      <name>New Zealand Emergency Mobile Alert</name>
+      <email>emergency.management@nema.govt.nz</email>
+    </author>
+    <id>https://alerthub.civildefence.govt.nz/messages/cap/2.49.0.0.554.4.515.515#0</id>
+    <updated>2026-12-25T23:00:50Z</updated>
+    <published>2026-12-25T23:00:49Z</published>
+    <content>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;alert xmlns="urn:oasis:names:tc:emergency:cap:1.2"&gt;&lt;identifier&gt;2.49.0.0.554.4.515.515&lt;/identifier&gt;&lt;sender&gt;info@fireandemergency.nz&lt;/sender&gt;&lt;sent&gt;2026-12-25T23:00:49-00:00&lt;/sent&gt;&lt;status&gt;Actual&lt;/status&gt;&lt;msgType&gt;Alert&lt;/msgType&gt;&lt;scope&gt;Public&lt;/scope&gt;&lt;info&gt;&lt;language&gt;en-US&lt;/language&gt;&lt;category&gt;Fire&lt;/category&gt;&lt;event&gt;F4614680&lt;/event&gt;&lt;urgency&gt;Immediate&lt;/urgency&gt;&lt;severity&gt;Severe&lt;/severity&gt;&lt;certainty&gt;Observed&lt;/certainty&gt;&lt;effective&gt;2026-12-25T23:00:49-00:00&lt;/effective&gt;&lt;expires&gt;2026-12-26T07:00:49-00:00&lt;/expires&gt;&lt;senderName&gt;Fire and Emergency New Zealand&lt;/senderName&gt;&lt;headline&gt;WILDFIRE - WEST MELTON&lt;/headline&gt;&lt;description&gt;FIRE AND EMERGENCY ALERT: Update 1200 hrs 26/12 - All residents from inside the area bounded by Old West Coast Rd (between Range Rd and Miners Rd), West Coast Rd to Halketts Rd and Weedons Ross Rd back to Old West Coast Rd must continue to stay out of the area. This will be reviewed at 2000 hrs on 26/12. For more information, go to firealert.nz&lt;/description&gt;&lt;area&gt;&lt;areaDesc&gt;West Melton Wildfire&lt;/areaDesc&gt;&lt;polygon&gt;-43.48001,172.28451 -43.48278,172.51118 -43.48252,172.51118 -43.51298,172.50979 -43.54116,172.49313 -43.53462,172.25535 -43.48001,172.28451&lt;/polygon&gt;&lt;/area&gt;&lt;/info&gt;&lt;/alert&gt;</content>
+    <summary>FIRE AND EMERGENCY ALERT: Update 1200 hrs 26/12 - All residents from inside the area bounded by Old West Coast Rd (between Range Rd and Miners Rd), West Coast Rd to Halketts Rd and Weedons Ross Rd back to Old West Coast Rd must continue to stay out of the area. This will be reviewed at 2000 hrs on 26/12. For more information, go to firealert.nz</summary>
   </entry>
 </feed>
